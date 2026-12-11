@@ -7,7 +7,7 @@ import * as path from 'path';
  * Resource-discipline guard for the real-app Joplin E2E harness.
  *
  * The harness launches a real Joplin desktop (Electron) under Xvfb. Two failure modes threaten the
- * developer's live desktop session (16 GB laptop, real Joplin already running):
+ * developer's live desktop session (an ordinary laptop, real Joplin already running):
  *
  *   1. A SIGKILLed / crashed run skips Playwright's per-spec `afterAll`, leaking the Joplin process
  *      tree, the Xvfb server, `/tmp/.X<n>-lock` files and `e2e/.profiles/profile-*` dirs.

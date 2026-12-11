@@ -10,3 +10,6 @@ e2e/.soak/
 test-results/
 playwright-report/
 .vscode/
+
+# Internal research notes: kept on disk, not published
+docs/research/
